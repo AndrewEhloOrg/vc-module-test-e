@@ -1,0 +1,24 @@
+{
+  "TestE": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-e:access": "Open TestE menu",
+    "test-e:create": "Create TestE related data",
+    "test-e:read": "View TestE related data",
+    "test-e:update": "Update TestE related data",
+    "test-e:delete": "Delete TestE related data"
+  },
+  "settings": {
+    "TestE": {
+      "Enabled": {
+        "title": "TestE Enabled",
+        "description": "TestE Enabled setting"
+      }
+    }
+  }
+}
